@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tôi Là Chập</title>
+<meta name="description" content="Tất cả các kênh của Tôi Là Chập.">
+<meta name="theme-color" content="#e2592c">
+<meta property="og:title" content="Tôi Là Chập">
+<meta property="og:url" content="https://gnas25.github.io/toilachap/">
+<meta property="og:image" content="https://gnas25.github.io/toilachap/avatar.png">
+<link rel="icon" href="avatar.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Phudu:wght@800;900&display=swap">
+<style>
+:root{--muc:#1b1426;--cam:#e2592c;--giay:#fff3dc;--vang:#ffd34f;--ngoc:#5cc6ba;--go:#b9743a;--do:#7a2430}
+*{box-sizing:border-box}
+img{height:auto}
+body{margin:0;background:var(--cam);color:var(--muc);font:600 1rem/1.45 "Barlow",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden}
+.cot{width:100%;max-width:460px;margin:0 auto;padding:0 20px}
+header{text-align:center}
+.tao{display:block;width:calc(100% + 40px);margin:0 -20px;aspect-ratio:1/.86;object-fit:cover;object-position:50% 12%;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+h1{position:relative;margin:-74px 0 0;font:900 clamp(3rem,15.5vw,4.6rem)/.95 Phudu,sans-serif;text-transform:uppercase;color:var(--vang);-webkit-text-stroke:14px var(--muc);paint-order:stroke fill;transform:rotate(-2deg);white-space:nowrap}
+header p{margin:14px 0 0;font-size:1.2rem;text-wrap:balance;max-width:23em;margin-inline:auto}
+nav.cot{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:26px;margin-bottom:44px}
+nav a{display:flex;align-items:center;gap:10px;min-height:66px;padding:10px 12px;min-width:0;background:var(--m);color:var(--muc);text-decoration:none;border:4px solid var(--muc);box-shadow:0 7px 0 var(--muc);transform:rotate(var(--r));transition:transform .15s,box-shadow .15s}
+nav a:nth-child(1){--m:var(--giay);--r:-1.4deg}
+nav a:nth-child(2){--m:var(--giay);--r:1deg}
+nav a:nth-child(3){--m:var(--vang);--r:0.9deg}
+nav a:nth-child(4){--m:var(--ngoc);--r:-1.1deg}
+nav a:nth-child(5){--m:var(--ngoc);--r:-0.8deg}
+nav a:nth-child(6){--m:var(--vang);--r:1.2deg}
+nav a:hover{transform:rotate(0) translateY(-2px);box-shadow:0 9px 0 var(--muc)}
+nav a:active{transform:rotate(0) translateY(6px);box-shadow:0 1px 0 var(--muc)}
+nav svg{width:30px;height:30px;flex:none;fill:currentColor}
+nav b{font:700 clamp(1.05rem,5vw,1.25rem)/1.2 "Barlow",sans-serif;white-space:nowrap}
+.ban{flex:1;position:relative;isolation:isolate;overflow:hidden;padding-bottom:36px}
+.duoi::before{content:"";position:absolute;z-index:-1;left:50%;top:72%;width:100vw;height:200vh;transform:translateX(-50%);background:linear-gradient(#d9975a 16px,var(--go) 16px);border-top:5px solid var(--muc)}
+.ban .cot{position:relative;text-align:center}
+.hop{all:unset;box-sizing:border-box;display:block;position:relative;width:min(300px,82%);margin:0 auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.nap,.than{display:block;width:100%}
+.nap{position:relative;z-index:4;margin-bottom:-28.6%;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.hop:hover .nap{transform:translateY(-6px) rotate(-3deg)}
+.mo .nap,.mo:hover .nap{transform:translateY(4px) rotate(-6deg)}
+.gieng{position:relative;z-index:2;height:0;margin:0 9%;transition:height .65s cubic-bezier(.25,1.2,.4,1),margin .65s}
+.mo .gieng{height:calc(var(--h)*1px);margin-bottom:-29%}
+.the{position:absolute;inset:0 0 auto;background:#fffaf0;border:4px solid var(--muc);padding:40% 14px 30%;visibility:hidden;transition:visibility 0s .65s}
+.mo .the{visibility:visible;transition:none}
+.the img{display:block;width:100%}
+.duoi{position:relative}
+.truoc{position:absolute;inset:0;z-index:3;background:url(hop.webp) 0 0/100% 100%;-webkit-mask:radial-gradient(45.9% 19.4% at 50% 22%,transparent 98.5%,#000 100%),linear-gradient(transparent 22%,#000 22%);-webkit-mask-composite:source-in;mask:radial-gradient(45.9% 19.4% at 50% 22%,transparent 98.5%,#000 100%) intersect,linear-gradient(transparent 22%,#000 22%)}
+h2{margin:16px 0 0;font:900 clamp(1.6rem,7.6vw,2rem)/1.15 Phudu,sans-serif;text-transform:uppercase;color:var(--giay);text-wrap:balance;-webkit-text-stroke:8px var(--muc);paint-order:stroke fill}
+.loi{display:block;margin-top:10px;color:var(--muc);font:600 clamp(.92rem,4.3vw,1.08rem)/1.35 "Barlow",sans-serif;text-align:center;text-wrap:balance}
+.luu{display:none;margin:18px auto 0;padding:13px 26px;background:var(--vang);color:var(--muc);border:4px solid var(--muc);box-shadow:0 5px 0 var(--muc);font:900 1.25rem/1.2 Phudu,sans-serif;text-transform:uppercase;text-decoration:none}
+.luu:active{transform:translateY(4px);box-shadow:0 1px 0 var(--muc)}
+.da-mo .luu{display:inline-block}
+:is(a,.hop):focus-visible{outline:4px solid #fff;outline-offset:5px}
+@media(max-width:374px){nav a{gap:7px;padding:10px 8px}nav svg{width:24px;height:24px}nav b{font-size:1rem}}
+@media(min-width:501px){.tao{-webkit-mask:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 82%,transparent) intersect,linear-gradient(90deg,transparent,#000 14% 86%,transparent)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="cot">
+<img class="tao" src="tao.webp" alt="" width="1080" height="1080">
+<h1>Tôi Là Chập</h1>
+<p>Cảm ơn tất cả ace đã theo dõi content của tôi trong suốt thời gian qua! Giữa cả nghìn video gái xinh, bạn đã chọn tôi!!!<br>I appreciate you all!!!</p>
+</header>
+<nav class="cot" aria-label="Các kênh">
+<a href="https://www.tiktok.com/@toilachap" aria-label="TikTok: toilachap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><b>toilachap</b></a>
+<a href="https://www.tiktok.com/@itsnader" aria-label="TikTok: itsnader"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><b>itsnader</b></a>
+<a href="https://www.youtube.com/@toilachap" aria-label="YouTube: toilachap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><b>toilachap</b></a>
+<a href="https://www.instagram.com/_gnas25_/" aria-label="Instagram: _gnas25_"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="17.6" cy="6.4" r="1.5"/></svg><b>_gnas25_</b></a>
+<a href="https://www.facebook.com/toilachap/" aria-label="Facebook: toilachap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.1 23.7v-8H6.6V12h2.5v-1.6c0-4.1 1.8-6 5.9-6 .8 0 2.1.2 2.6.3V8h-1.4c-2 0-2.7.7-2.7 2.7V12h3.9l-.7 3.7h-3.2v8z"/></svg><b>toilachap</b></a>
+<a href="https://www.facebook.com/itsn4de/" aria-label="Facebook: itsn4de"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.1 23.7v-8H6.6V12h2.5v-1.6c0-4.1 1.8-6 5.9-6 .8 0 2.1.2 2.6.3V8h-1.4c-2 0-2.7.7-2.7 2.7V12h3.9l-.7 3.7h-3.2v8z"/></svg><b>itsn4de</b></a>
+</nav>
+<section class="ban">
+<div class="cot" id="gop">
+<button class="hop" id="hop" type="button" aria-expanded="false" aria-describedby="loi" aria-label="Mở hộp xem mã QR ủng hộ">
+<img class="nap" src="nap.webp" alt="" width="960" height="330">
+<span class="gieng" id="gieng" style="display:block"><span class="the" id="the"><img src="qr.png" alt="Mã QR chuyển khoản ủng hộ" width="400" height="400"><span class="loi" id="loi">Đấy, có mỗi cái mã&nbsp;QR.<br>Bạn mời cốc trà&nbsp;đá,<br>tôi thức thêm một đêm<br>làm tập mới.</span></span></span>
+<span class="duoi" style="display:block"><img class="than" src="hop.webp" alt="" width="960" height="590"><span class="truoc"></span></span>
+</button>
+<h2>Mở ra xem trong hộp có gì nàoooo!</h2>
+<a class="luu" href="qr.png" download="QR_ToiLaChap.png">Lưu mã QR</a>
+</div>
+</section>
+<script>
+const hop=document.getElementById('hop'),the=document.getElementById('the'),gop=document.getElementById('gop');
+hop.addEventListener('click',()=>{
+  hop.style.setProperty('--h',the.offsetHeight);
+  const mo=hop.classList.toggle('mo');
+  gop.classList.toggle('da-mo',mo);
+  hop.setAttribute('aria-expanded',mo);
+  if(mo)setTimeout(()=>gop.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'end'}),720);
+});
+</script>
+</body>
+</html>
