@@ -88,7 +88,7 @@ h2{margin:16px 0 0;font:900 clamp(1.6rem,7.6vw,2rem)/1.15 Phudu,sans-serif;text-
 <img class="nap" src="nap.webp" alt="" width="960" height="330">
 <span class="gieng" id="gieng" style="display:block"><span class="the" id="the"><img src="qr.png" alt="Mã QR mời trà đá" width="400" height="400"><span class="loi" id="loi">Đấy, có mỗi tờ giấy này.<br>Bạn mời cốc trà&nbsp;đá,<br>tôi thức thêm một đêm<br>làm tập mới.</span>
 <span class="luoi">Lười quét thì chép số này:</span>
-<button class="chep" id="chep" type="button"><span id="nhan" aria-live="polite">MB Bank</span><b id="so">0040303251006</b></button></span></span>
+<button class="chep" id="chep" type="button"><span id="nhan" aria-live="polite">Mờ bê</span><b id="so">0040303251006</b></button></span></span>
 <span class="duoi" style="display:block"><img class="than" src="hop.webp" alt="" width="960" height="590"><span class="truoc"></span></span>
 </div>
 <h2>Mở ra xem trong hộp có gì nàoooo!</h2>
@@ -120,7 +120,7 @@ chep.addEventListener('click',async e=>{
   chep.classList.toggle('roi',ok);
   nhan.textContent=ok?'Chép rồi nhé!':'Giữ vào số để chép';
   if(ok)getSelection().removeAllRanges();else getSelection().selectAllChildren(so);
-  clearTimeout(hen);hen=setTimeout(()=>{chep.classList.remove('roi');nhan.textContent='MB Bank'},ok?2500:8000);
+  clearTimeout(hen);hen=setTimeout(()=>{chep.classList.remove('roi');nhan.textContent='Mờ bê'},ok?2500:8000);
 });
 </script>
 </body>
