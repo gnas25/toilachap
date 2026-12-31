@@ -52,10 +52,16 @@ nav small{display:block;font-size:.8em;font-weight:600}
 .truoc{position:absolute;inset:0;z-index:3;background:url(hop.webp) 0 0/100% 100%;-webkit-mask:radial-gradient(45.9% 19.4% at 50% 22%,transparent 98.5%,#000 100%),linear-gradient(transparent 22%,#000 22%);-webkit-mask-composite:source-in;mask:radial-gradient(45.9% 19.4% at 50% 22%,transparent 98.5%,#000 100%) intersect,linear-gradient(transparent 22%,#000 22%)}
 h2{margin:16px 0 0;font:900 clamp(1.6rem,7.6vw,2rem)/1.15 Phudu,sans-serif;text-transform:uppercase;color:var(--giay);text-wrap:balance;-webkit-text-stroke:8px var(--muc);paint-order:stroke fill}
 .loi{display:block;margin-top:10px;color:var(--muc);font:600 clamp(.92rem,4.3vw,1.08rem)/1.35 "Barlow",sans-serif;text-align:center;text-wrap:balance}
+.bam{all:unset;position:absolute;inset:0}
+.hop:has(.bam:focus-visible){outline:4px solid #fff;outline-offset:5px}
+.luoi{display:block;margin-top:14px;padding-top:12px;border-top:3px dashed var(--muc);font:600 clamp(.8rem,3.7vw,.95rem)/1.3 "Barlow",sans-serif;text-align:center}
+.chep{display:block;width:100%;margin-top:8px;padding:7px 4px 8px;background:var(--vang);color:var(--muc);border:3px solid var(--muc);border-radius:0;font:600 .95rem/1.25 "Barlow",sans-serif;text-align:center;cursor:pointer;touch-action:manipulation}
+.chep b{display:block;font-weight:700;font-size:clamp(1.05rem,5.2vw,1.3rem);white-space:nowrap;-webkit-user-select:text;user-select:text}
+.chep.roi{background:var(--ngoc)}
 .luu{display:none;margin:18px auto 0;padding:13px 26px;background:var(--vang);color:var(--muc);border:4px solid var(--muc);box-shadow:0 5px 0 var(--muc);font:900 1.25rem/1.2 Phudu,sans-serif;text-transform:uppercase;text-decoration:none}
 .luu:active{transform:translateY(4px);box-shadow:0 1px 0 var(--muc)}
 .da-mo .luu{display:inline-block}
-:is(a,.hop):focus-visible{outline:4px solid #fff;outline-offset:5px}
+:is(a,.chep):focus-visible{outline:4px solid #fff;outline-offset:5px}
 @media(max-width:374px){nav a{gap:7px;padding:10px 8px}nav svg{width:25px;height:25px}nav b{font-size:.95rem}}
 @media(min-width:501px){.tao{-webkit-mask:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 82%,transparent) intersect,linear-gradient(90deg,transparent,#000 14% 86%,transparent)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -77,11 +83,14 @@ h2{margin:16px 0 0;font:900 clamp(1.6rem,7.6vw,2rem)/1.15 Phudu,sans-serif;text-
 </nav>
 <section class="ban">
 <div class="cot" id="gop">
-<button class="hop" id="hop" type="button" aria-expanded="false" aria-describedby="loi" aria-label="Mở hộp">
+<div class="hop" id="hop">
+<button class="bam" id="bam" type="button" aria-expanded="false" aria-label="Mở hộp"></button>
 <img class="nap" src="nap.webp" alt="" width="960" height="330">
-<span class="gieng" id="gieng" style="display:block"><span class="the" id="the"><img src="qr.png" alt="Mã QR mời trà đá" width="400" height="400"><span class="loi" id="loi">Đấy, có mỗi tờ giấy này.<br>Bạn mời cốc trà&nbsp;đá,<br>tôi thức thêm một đêm<br>làm tập mới.</span></span></span>
+<span class="gieng" id="gieng" style="display:block"><span class="the" id="the"><img src="qr.png" alt="Mã QR mời trà đá" width="400" height="400"><span class="loi" id="loi">Đấy, có mỗi tờ giấy này.<br>Bạn mời cốc trà&nbsp;đá,<br>tôi thức thêm một đêm<br>làm tập mới.</span>
+<span class="luoi">Lười quét thì chép số này:</span>
+<button class="chep" id="chep" type="button"><span id="nhan" aria-live="polite">MB Bank</span><b id="so">0040303251006</b></button></span></span>
 <span class="duoi" style="display:block"><img class="than" src="hop.webp" alt="" width="960" height="590"><span class="truoc"></span></span>
-</button>
+</div>
 <h2>Mở ra xem trong hộp có gì nàoooo!</h2>
 <a class="luu" href="qr.png" download="Tra_da_cho_Chap.png">Cất tờ giấy</a>
 </div>
@@ -92,8 +101,26 @@ hop.addEventListener('click',()=>{
   hop.style.setProperty('--h',the.offsetHeight);
   const mo=hop.classList.toggle('mo');
   gop.classList.toggle('da-mo',mo);
-  hop.setAttribute('aria-expanded',mo);
+  document.getElementById('bam').setAttribute('aria-expanded',mo);
   if(mo)setTimeout(()=>gop.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'end'}),720);
+});
+const chep=document.getElementById('chep'),so=document.getElementById('so'),nhan=document.getElementById('nhan');
+let hen;
+async function chepSo(t){
+  try{await navigator.clipboard.writeText(t);return true}catch{}
+  const o=document.createElement('textarea');
+  o.value=t;o.readOnly=true;o.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';
+  document.body.append(o);o.focus({preventScroll:true});o.setSelectionRange(0,t.length);
+  let ok=false;try{ok=document.execCommand('copy')}catch{}
+  o.remove();chep.focus({preventScroll:true});return ok;
+}
+chep.addEventListener('click',async e=>{
+  e.stopPropagation();
+  const ok=await chepSo(so.textContent);
+  chep.classList.toggle('roi',ok);
+  nhan.textContent=ok?'Chép rồi nhé!':'Giữ vào số để chép';
+  if(ok)getSelection().removeAllRanges();else getSelection().selectAllChildren(so);
+  clearTimeout(hen);hen=setTimeout(()=>{chep.classList.remove('roi');nhan.textContent='MB Bank'},ok?2500:8000);
 });
 </script>
 </body>
